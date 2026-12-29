@@ -1,0 +1,17 @@
+{
+  "name": "Pet da Má — Gestão Pet",
+  "short_name": "Pet da Má",
+  "description": "Agenda, clientes, PDV e financeiro do Pet da Má",
+  "lang": "pt-BR",
+  "start_url": "/pet-da-ma/",
+  "scope": "/pet-da-ma/",
+  "display": "standalone",
+  "background_color": "#F4F6F9",
+  "theme_color": "#F4F6F9",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/pet-da-ma/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/pet-da-ma/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/pet-da-ma/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
